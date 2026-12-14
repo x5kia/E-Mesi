@@ -120,8 +120,7 @@ h3{margin:6px 0 0;font-size:15px}
   <div class="bd">
     <div class="plate"><img src="img/lh-logo.webp" alt="農禾企業股份有限公司 LONG HAEUSER ENTERPRISE CO., LTD."></div>
     <div class="band g"><small>專營</small><b>北美黃檜、美西側柏（香杉）、花旗松</b></div>
-    <h3>木材供應</h3><div class="svc" id="wSup"></div>
-    <h3>專案服務</h3><div class="svc" id="wPro"></div>
+    <div class="sweet g"><small>甜蜜點</small><b>選對木頭，一次做對</b><p>樹種、規格、加工、施工都由同一個窗口把關。你只要說出用途，剩下的交給我們。</p></div>
     <h3>應用範圍</h3><div class="chips" id="wUse"></div>
     <h3>適合的客戶</h3><div class="chips" id="wCli"></div>
   </div>
@@ -129,14 +128,28 @@ h3{margin:6px 0 0;font-size:15px}
 
 <style>
 .pain{display:flex;flex-direction:column;gap:10px}
+.ps{display:flex;flex-direction:column;gap:10px}
+.ps article{border:1px solid var(--line);border-radius:16px;padding:14px 15px;display:flex;flex-direction:column;gap:8px}
+.ps h4{margin:0;font-size:17px}
+.ps p{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:start;font-size:14px;line-height:1.55}
+.ps p.pp{color:var(--mute)}
+.ps p.sw{font-weight:500}
+.ps .tag{padding:2px 8px;font-size:12px}
+.tag.m{background:var(--soft);color:var(--mute)}
+.sweet{border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:4px}
+.sweet.g{background:var(--gt);color:light-dark(#1f5c28,#bfe3c5)}
+.sweet small{font-size:13px;font-weight:700}.sweet b{font-size:19px}.sweet p{margin:0;font-size:14px}
 .pain div{background:var(--soft);border-radius:14px;padding:13px 14px;display:flex;flex-direction:column;gap:6px}
 .pain q{quotes:none;font-size:14px;color:var(--mute)}
 .pain p{margin:0;display:flex;gap:8px;align-items:flex-start;font-weight:500}
 .pain p .tag{flex:none;padding:2px 8px;font-size:12px}
 </style>
-<section class="pg" id="wood-pain" data-k="wood" aria-label="農禾木材：痛點與解法">
-  <div class="hd g"><small>痛點與解法</small><h2>你遇到的麻煩，我們來處理</h2></div>
-  <div class="bd"><div class="pain" id="wPain"></div></div>
+<section class="pg" id="wood-pain" data-k="wood" aria-label="農禾木材：服務的痛點與甜蜜點">
+  <div class="hd g"><small>服務細項・痛點 × 甜蜜點</small><h2>你卡關的地方，正是我們的專長</h2></div>
+  <div class="bd">
+    <h3>木材供應</h3><div class="ps" id="wSup"></div>
+    <h3>專案服務</h3><div class="ps" id="wPro"></div>
+  </div>
 </section>
 
 <style>
@@ -198,14 +211,14 @@ dt{font-size:12px;color:var(--mute)}dd{margin:0;font-size:15px;overflow-wrap:any
   <div class="hd b"><small>拉姆斯行動酒吧・創辦人</small><h2>把吧台帶到你的派對現場</h2><p>RAMMUS LITTLE BAR</p></div>
   <div class="bd">
     <div class="plate"><img src="img/rammus.webp" alt="拉姆斯行動酒吧 Logo" style="width:150px"></div>
-    <div class="band b"><small>最大的不同</small><b>喝完不用移動</b><p>吧台直接到你家、民宿或營地，盡興之後就地休息，從根本避開酒後開車的風險。</p></div>
-    <h3>服務項目</h3><div class="svc" id="bSvc"></div>
+    <div class="band b"><small>最大的不同</small><b>喝完不用移動</b><p>痛點：喝了酒還得開車、叫車，散場最掃興。<br>甜蜜點：酒吧來找你，盡興到最後一杯，直接回房休息，從根本避開酒駕風險。</p></div>
+    <h3>適合的場合</h3><div class="chips" id="bUse"></div>
   </div>
 </section>
 
-<section class="pg" id="bar-pain" data-k="bar" aria-label="拉姆斯酒吧：痛點與解法">
-  <div class="hd b"><small>痛點與解法</small><h2>你只要負責開心</h2></div>
-  <div class="bd"><div class="pain" id="bPain"></div></div>
+<section class="pg" id="bar-pain" data-k="bar" aria-label="拉姆斯酒吧：服務的痛點與甜蜜點">
+  <div class="hd b"><small>服務項目・痛點 × 甜蜜點</small><h2>你只要負責開心</h2></div>
+  <div class="bd"><div class="ps" id="bSvc"></div></div>
 </section>
 
 <section class="pg" id="bar-value" data-k="bar" aria-label="拉姆斯酒吧：價值與流程">
@@ -255,39 +268,30 @@ const pain=(a,c)=>a.map(([q,s])=>`<div><q>${esc(q)}</q><p><span class="tag ${c}"
 const val=a=>a.map(([t,d])=>`<div><b>${esc(t)}</b><span>${esc(d)}</span></div>`).join('');
 const steps=a=>a.map(([t,d],i)=>`<div><i>${i+1}</i><div><b>${esc(t)}</b><span>${esc(d)}</span></div></div>`).join('');
 
-$('wSup').innerHTML=svc([
- ['北美黃檜','香氣沉穩、耐久，寺廟與和風建築常用'],
- ['美西側柏（香杉）','質地輕、紋理細，室內外都適用'],
- ['花旗松','強度高，木構結構與大跨距構件的首選'],
- ['碳化木・集成材','尺寸穩定，適合戶外景觀與大型構件'],
- ['原木寬板（桌板）','一木成桌，每塊紋理都不一樣']]);
-$('wPro').innerHTML=svc([
- ['客製化家具','依空間、尺寸、用途量身製作'],
- ['客製化獎牌','實木獎牌，適合企業表揚、活動、紀念'],
- ['特殊規格製作','非標準尺寸、指定斷面，依圖加工'],
- ['地板鋪設','從選材到施工一次完成']]);
+const ps=(a,c)=>a.map(([t,p,w])=>`<article><h4>${esc(t)}</h4><p class="pp"><span class="tag m">痛點</span>${esc(p)}</p><p class="sw"><span class="tag ${c}">甜蜜點</span>${esc(w)}</p></article>`).join('');
+$('wSup').innerHTML=ps([
+ ['北美黃檜','寺廟、和風建築要經得起歲月，一般木料撐不久，香氣也不對味','天然香氣沉穩、耐久，時間越久越有味道'],
+ ['美西側柏（香杉）','戶外木作怕潮怕腐，木料又重，施工吃力','質輕好加工、天然耐候，室內外都好用'],
+ ['花旗松','木構建築要大跨距，材料強度不夠就得多加柱子','強度高、尺寸大，撐得起開闊的梁柱空間'],
+ ['碳化木・集成材','日曬雨淋之後木作翹曲變形，維修沒完沒了','尺寸穩定、不易變形，戶外景觀更省心'],
+ ['原木寬板（桌板）','想要一張有故事的大桌，市面上幾乎都是拼接板','一木成桌，紋理獨一無二，可以傳家的桌子']],'g');
+$('wPro').innerHTML=ps([
+ ['客製化家具','現成家具尺寸差一點、風格差一點，怎麼擺都不對','依空間量身製作，從選材開始就為你的家設計'],
+ ['客製化獎牌','壓克力獎牌千篇一律，收到就收進抽屜','實木質感有溫度，讓人捨不得收起來'],
+ ['特殊規格製作','非標準尺寸到處問不到，買到還得再找人加工','依圖面裁切加工，一次到位'],
+ ['地板鋪設','買料、找師傅分開處理，出了問題互相推責任','選材到施工同一窗口，品質與責任一條龍']],'g');
 $('wUse').innerHTML=chips(['神社寺廟用建材','室內裝修用材','木構建築用材','戶外景觀用材','碳化木、集成材','原木寬板（桌板）']);
 $('wCli').innerHTML=chips(['寺廟・神社','建築師・設計師','營造・木構廠商','景觀工程','自宅・工作室屋主']);
-$('wPain').innerHTML=pain([
- ['找不到指定樹種，或需要大尺寸料','專營北美進口木材，大料、寬板都可以詢問'],
- ['買來的料規格不合，還要另外找人加工','特殊規格製作，依圖面裁切加工'],
- ['選材、家具、地板要分別找不同廠商','一個窗口，從材料一路到成品'],
- ['不知道戶外、室內、結構該用哪種木材','依用途建議適合的樹種與處理方式'],
- ['想送有質感、有溫度的紀念品','客製化實木獎牌']],'g');
 $('wVal').innerHTML=val([['省心','一個窗口，選材到施工'],['看得到實料','宜蘭展場親自挑選'],['用得對','依用途配對樹種，減少變形腐朽'],['獨一無二','原木寬板與客製作品']]);
 $('wStep').innerHTML=steps([['需求諮詢','用途、尺寸、預算、時程'],['選材與報價','建議樹種，附規格與報價'],['加工製作','裁切加工、家具或獎牌製作'],['交貨・施工','配送、地板鋪設與售後服務']]);
-$('bSvc').innerHTML=svc([
- ['慶生派對','為壽星設計一杯專屬特調'],
- ['餐會活動','企業聚餐、春酒尾牙的現場吧台'],
- ['到府服務','吧台直接到你家或指定場地'],
- ['民宿包棟調酒','讓包棟旅行的夜晚多一個亮點'],
- ['露營調酒','營地現調，在星空下喝一杯'],
- ['餐點服務','可協助安排餐點，酒水餐食一次到位']]);
-$('bPain').innerHTML=pain([
- ['喝了酒之後要移動，開車不安全、叫車也麻煩','吧台到你身邊，喝完就地休息，不用移動'],
- ['辦派對只會買啤酒，自己調酒手忙腳亂','調酒師到現場調製'],
- ['酒水、餐點要分頭張羅，主人忙不過來','酒水與餐點都能一起安排，主人也能好好享受'],
- ['活動千篇一律，沒有記憶點','依活動主題客製酒單']],'b');
+$('bUse').innerHTML=chips(['生日派對','公司聚餐・尾牙春酒','朋友家聚','民宿包棟','露營・車宿']);
+$('bSvc').innerHTML=ps([
+ ['慶生派對','生日只有蛋糕和啤酒，少了一點驚喜','為壽星調一杯專屬特調，現場就是最好的禮物'],
+ ['餐會活動','尾牙春酒的飲料千篇一律，主辦人還要到處張羅','現場吧台就是焦點，賓客自然聚在一起聊開'],
+ ['到府服務','想在家招待朋友，卻只會開罐裝飲料','吧台搬進客廳，你家就是今晚的酒吧'],
+ ['民宿包棟調酒','包棟的夜晚只剩打牌、喝超商買的酒','專屬調酒時光，讓旅行夜晚成為最難忘的一段'],
+ ['露營調酒','營地喝酒只能從冰桶裡撈啤酒','星空下現調雞尾酒，營地秒變戶外酒吧'],
+ ['餐點服務','酒水、餐點分頭張羅，主人忙到沒空玩','可協助安排餐點，酒水餐食一次搞定，主人也能當客人']],'b');
 $('bVal').innerHTML=val([['安心','不用喝完再移動，避開酒駕風險'],['省心','酒水、餐點、設備、收拾全包'],['氛圍','現場調酒就是一場表演'],['記憶點','專屬酒單與打卡畫面']]);
 $('bStep').innerHTML=steps([['預約洽詢','日期、人數、場地、活動主題'],['酒單與餐點規劃','依主題和喜好客製'],['現場服務','搭設吧台、調酒、出餐'],['收拾離場','清潔收尾，不留麻煩']]);
 

@@ -219,160 +219,115 @@
             {
               "type": "box",
               "layout": "vertical",
-              "spacing": "xs",
+              "spacing": "md",
               "contents": [
                 {
                   "type": "box",
-                  "layout": "baseline",
-                  "spacing": "sm",
+                  "layout": "vertical",
+                  "spacing": "none",
                   "contents": [
-                    {
-                      "type": "text",
-                      "text": "●",
-                      "size": "xxs",
-                      "color": "#2E7D3A",
-                      "flex": 0
-                    },
                     {
                       "type": "text",
                       "text": "原木寬板",
-                      "wrap": true,
                       "size": "sm",
                       "weight": "bold",
-                      "color": "#151A18",
-                      "flex": 0
+                      "color": "#2E7D3A",
+                      "wrap": true
                     },
                     {
                       "type": "text",
-                      "text": "一木成桌",
-                      "wrap": true,
+                      "text": "不要拼接板？一木成桌，紋理獨一無二",
                       "size": "xs",
-                      "color": "#555E59",
-                      "flex": 1
+                      "color": "#151A18",
+                      "wrap": true
                     }
                   ]
                 },
                 {
                   "type": "box",
-                  "layout": "baseline",
-                  "spacing": "sm",
+                  "layout": "vertical",
+                  "spacing": "none",
                   "contents": [
-                    {
-                      "type": "text",
-                      "text": "●",
-                      "size": "xxs",
-                      "color": "#2E7D3A",
-                      "flex": 0
-                    },
                     {
                       "type": "text",
                       "text": "客製化家具",
-                      "wrap": true,
                       "size": "sm",
                       "weight": "bold",
-                      "color": "#151A18",
-                      "flex": 0
+                      "color": "#2E7D3A",
+                      "wrap": true
                     },
                     {
                       "type": "text",
-                      "text": "依空間量身製作",
-                      "wrap": true,
+                      "text": "現成的差一點？依空間量身做到剛好",
                       "size": "xs",
-                      "color": "#555E59",
-                      "flex": 1
+                      "color": "#151A18",
+                      "wrap": true
                     }
                   ]
                 },
                 {
                   "type": "box",
-                  "layout": "baseline",
-                  "spacing": "sm",
+                  "layout": "vertical",
+                  "spacing": "none",
                   "contents": [
-                    {
-                      "type": "text",
-                      "text": "●",
-                      "size": "xxs",
-                      "color": "#2E7D3A",
-                      "flex": 0
-                    },
                     {
                       "type": "text",
                       "text": "客製化獎牌",
-                      "wrap": true,
                       "size": "sm",
                       "weight": "bold",
-                      "color": "#151A18",
-                      "flex": 0
+                      "color": "#2E7D3A",
+                      "wrap": true
                     },
                     {
                       "type": "text",
-                      "text": "企業表揚、紀念",
-                      "wrap": true,
+                      "text": "壓克力太普通？實木有溫度，捨不得收",
                       "size": "xs",
-                      "color": "#555E59",
-                      "flex": 1
+                      "color": "#151A18",
+                      "wrap": true
                     }
                   ]
                 },
                 {
                   "type": "box",
-                  "layout": "baseline",
-                  "spacing": "sm",
+                  "layout": "vertical",
+                  "spacing": "none",
                   "contents": [
-                    {
-                      "type": "text",
-                      "text": "●",
-                      "size": "xxs",
-                      "color": "#2E7D3A",
-                      "flex": 0
-                    },
                     {
                       "type": "text",
                       "text": "特殊規格製作",
-                      "wrap": true,
                       "size": "sm",
                       "weight": "bold",
-                      "color": "#151A18",
-                      "flex": 0
+                      "color": "#2E7D3A",
+                      "wrap": true
                     },
                     {
                       "type": "text",
-                      "text": "依圖加工",
-                      "wrap": true,
+                      "text": "尺寸到處問不到？依圖加工一次到位",
                       "size": "xs",
-                      "color": "#555E59",
-                      "flex": 1
+                      "color": "#151A18",
+                      "wrap": true
                     }
                   ]
                 },
                 {
                   "type": "box",
-                  "layout": "baseline",
-                  "spacing": "sm",
+                  "layout": "vertical",
+                  "spacing": "none",
                   "contents": [
                     {
                       "type": "text",
-                      "text": "●",
-                      "size": "xxs",
-                      "color": "#2E7D3A",
-                      "flex": 0
-                    },
-                    {
-                      "type": "text",
                       "text": "地板鋪設",
-                      "wrap": true,
                       "size": "sm",
                       "weight": "bold",
-                      "color": "#151A18",
-                      "flex": 0
+                      "color": "#2E7D3A",
+                      "wrap": true
                     },
                     {
                       "type": "text",
-                      "text": "選材到施工",
-                      "wrap": true,
+                      "text": "料和師傅分開找？選材到施工一個窗口",
                       "size": "xs",
-                      "color": "#555E59",
-                      "flex": 1
+                      "color": "#151A18",
+                      "wrap": true
                     }
                   ]
                 }
@@ -512,177 +467,139 @@
                 {
                   "type": "text",
                   "text": "喝完不用移動",
-                  "wrap": true,
                   "size": "md",
                   "weight": "bold",
                   "color": "#1F6E9C"
                 },
                 {
                   "type": "text",
-                  "text": "吧台到你家、民宿或營地，盡興後就地休息",
-                  "wrap": true,
+                  "text": "痛點：喝了酒還得開車、叫車",
                   "size": "xs",
-                  "color": "#1F6E9C"
+                  "color": "#555E59",
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "甜蜜點：酒吧來找你，盡興後直接休息",
+                  "size": "xs",
+                  "color": "#1F6E9C",
+                  "weight": "bold",
+                  "wrap": true
                 }
               ]
             },
             {
               "type": "box",
               "layout": "vertical",
-              "spacing": "xs",
+              "spacing": "md",
               "contents": [
                 {
                   "type": "box",
-                  "layout": "baseline",
-                  "spacing": "sm",
+                  "layout": "vertical",
+                  "spacing": "none",
                   "contents": [
-                    {
-                      "type": "text",
-                      "text": "●",
-                      "size": "xxs",
-                      "color": "#1F6E9C",
-                      "flex": 0
-                    },
                     {
                       "type": "text",
                       "text": "慶生派對",
-                      "wrap": true,
                       "size": "sm",
                       "weight": "bold",
-                      "color": "#151A18",
-                      "flex": 0
+                      "color": "#1F6E9C",
+                      "wrap": true
                     },
                     {
                       "type": "text",
-                      "text": "專屬特調",
-                      "wrap": true,
+                      "text": "只有蛋糕啤酒？壽星專屬特調當驚喜",
                       "size": "xs",
-                      "color": "#555E59",
-                      "flex": 1
+                      "color": "#151A18",
+                      "wrap": true
                     }
                   ]
                 },
                 {
                   "type": "box",
-                  "layout": "baseline",
-                  "spacing": "sm",
+                  "layout": "vertical",
+                  "spacing": "none",
                   "contents": [
-                    {
-                      "type": "text",
-                      "text": "●",
-                      "size": "xxs",
-                      "color": "#1F6E9C",
-                      "flex": 0
-                    },
                     {
                       "type": "text",
                       "text": "餐會活動",
-                      "wrap": true,
                       "size": "sm",
                       "weight": "bold",
-                      "color": "#151A18",
-                      "flex": 0
+                      "color": "#1F6E9C",
+                      "wrap": true
                     },
                     {
                       "type": "text",
-                      "text": "聚餐、春酒尾牙",
-                      "wrap": true,
+                      "text": "飲料千篇一律？現場吧台成為焦點",
                       "size": "xs",
-                      "color": "#555E59",
-                      "flex": 1
+                      "color": "#151A18",
+                      "wrap": true
                     }
                   ]
                 },
                 {
                   "type": "box",
-                  "layout": "baseline",
-                  "spacing": "sm",
+                  "layout": "vertical",
+                  "spacing": "none",
                   "contents": [
-                    {
-                      "type": "text",
-                      "text": "●",
-                      "size": "xxs",
-                      "color": "#1F6E9C",
-                      "flex": 0
-                    },
                     {
                       "type": "text",
                       "text": "到府服務",
-                      "wrap": true,
                       "size": "sm",
                       "weight": "bold",
-                      "color": "#151A18",
-                      "flex": 0
+                      "color": "#1F6E9C",
+                      "wrap": true
                     },
                     {
                       "type": "text",
-                      "text": "吧台到你家",
-                      "wrap": true,
+                      "text": "只會開罐裝？吧台搬進你家客廳",
                       "size": "xs",
-                      "color": "#555E59",
-                      "flex": 1
+                      "color": "#151A18",
+                      "wrap": true
                     }
                   ]
                 },
                 {
                   "type": "box",
-                  "layout": "baseline",
-                  "spacing": "sm",
+                  "layout": "vertical",
+                  "spacing": "none",
                   "contents": [
-                    {
-                      "type": "text",
-                      "text": "●",
-                      "size": "xxs",
-                      "color": "#1F6E9C",
-                      "flex": 0
-                    },
                     {
                       "type": "text",
                       "text": "民宿包棟・露營",
-                      "wrap": true,
                       "size": "sm",
                       "weight": "bold",
-                      "color": "#151A18",
-                      "flex": 0
+                      "color": "#1F6E9C",
+                      "wrap": true
                     },
                     {
                       "type": "text",
-                      "text": "旅行夜晚的亮點",
-                      "wrap": true,
+                      "text": "夜晚只能喝超商酒？星空下現調雞尾酒",
                       "size": "xs",
-                      "color": "#555E59",
-                      "flex": 1
+                      "color": "#151A18",
+                      "wrap": true
                     }
                   ]
                 },
                 {
                   "type": "box",
-                  "layout": "baseline",
-                  "spacing": "sm",
+                  "layout": "vertical",
+                  "spacing": "none",
                   "contents": [
                     {
                       "type": "text",
-                      "text": "●",
-                      "size": "xxs",
-                      "color": "#1F6E9C",
-                      "flex": 0
-                    },
-                    {
-                      "type": "text",
                       "text": "餐點服務",
-                      "wrap": true,
                       "size": "sm",
                       "weight": "bold",
-                      "color": "#151A18",
-                      "flex": 0
+                      "color": "#1F6E9C",
+                      "wrap": true
                     },
                     {
                       "type": "text",
-                      "text": "酒水餐食一次到位",
-                      "wrap": true,
+                      "text": "酒水餐點分頭找？一次搞定，主人也能玩",
                       "size": "xs",
-                      "color": "#555E59",
-                      "flex": 1
+                      "color": "#151A18",
+                      "wrap": true
                     }
                   ]
                 }
