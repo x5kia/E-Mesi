@@ -28,14 +28,14 @@
 2. **Add new site** → **Import an existing project** → 選 **GitHub** → 授權後選 `terry-card`。
 3. Build command 留空、Publish directory 留空（或填 `.`），按 **Deploy**。
 4. 約 1 分鐘後會得到網址，例如 `https://xxxx.netlify.app`。
-5. **Site configuration → Change site name** 可以改成好記的名字，例如 `terry-yang` → `https://terry-yang.netlify.app`。
+5. **Site configuration → Change site name** 可以改成好記的名字，例如 `terry-yang` → `https://woodtobar-terry.netlify.app`。
 
 ### 3. 修正聊天室預覽圖（重要）
 `index.html` 第 12 行：
 ```html
-<meta property="og:image" content="https://terry-yang.netlify.app/img/og.jpg">
+<meta property="og:image" content="https://woodtobar-terry.netlify.app/img/og.jpg">
 ```
-目前預設為 `terry-yang`；如果你的 Netlify 網站名稱不同，請改成你的名稱。直接在 GitHub 網頁點檔案 → 鉛筆圖示編輯 → Commit，Netlify 會自動重新發布。
+目前預設為 `woodtobar-terry`；如果你的 Netlify 網站名稱不同，請改成你的名稱。直接在 GitHub 網頁點檔案 → 鉛筆圖示編輯 → Commit，Netlify 會自動重新發布。
 
 > LINE 會快取預覽圖，第一次貼的連結如果預覽不對，可在網址後面加 `?v=2` 再貼一次。
 
@@ -55,7 +55,7 @@
 | `#bar-value` | 拉姆斯：價值與流程 |
 | `#bar-contact` | 拉姆斯：預約洽詢 |
 
-例：要給酒吧客戶，就傳 `https://terry-yang.netlify.app/#bar`。
+例：要給酒吧客戶，就傳 `https://woodtobar-terry.netlify.app/#bar`。
 
 ## 之後要改內容
 
