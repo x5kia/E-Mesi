@@ -39,7 +39,7 @@ header{display:flex;justify-content:center;padding:10px 12px 8px}
 .track{position:relative;display:flex;gap:14px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding:4px max(12px,calc(50% - 210px));scrollbar-width:none;scroll-behavior:smooth}
 .track::-webkit-scrollbar{display:none}
 .pg:focus{outline:none}
-.pg{flex:0 0 min(100%,420px);scroll-snap-align:center;background:var(--card);border-radius:24px;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column}
+.pg{scrollbar-width:thin;flex:0 0 min(100%,420px);scroll-snap-align:center;background:var(--card);border-radius:24px;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column}
 footer{display:flex;align-items:center;justify-content:center;gap:12px;padding:8px 12px 12px}
 .nav{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;display:grid;place-items:center}
 .dots{display:flex;gap:6px;align-items:center}
@@ -159,7 +159,7 @@ h3{margin:6px 0 0;font-size:15px}
 .val.g div{background:var(--g)}.val.b div{background:var(--b)}
 .val b{font-size:18px}.val span{font-size:13px;opacity:.92;line-height:1.5}
 .steps{display:flex;flex-direction:column}
-.steps div{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:10px 0;align-items:start}
+.steps>div{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:10px 0;align-items:start}
 .steps i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-style:normal;font-weight:700}
 .steps.g i{background:var(--g)}.steps.b i{background:var(--b)}
 .steps b{display:block}.steps span{font-size:13px;color:var(--mute)}
