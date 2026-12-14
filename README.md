@@ -65,3 +65,14 @@
 
 ## 選用：綁定自己的網域
 Netlify → **Domain management → Add a domain**，依畫面指示到網域商設定 DNS。
+
+## LINE 卡片（Flex Message）
+
+| 檔案 | 用途 |
+|---|---|
+| `flex.json` | 卡片內容本體（carousel），貼進 Flex Message Simulator 預覽用 |
+| `flex-message.json` | 完整訊息（含 altText），分享頁送出用 |
+| `share.html` | LIFF 分享頁：選好友/群組，把卡片送出去 |
+| `img/lh-logo.png`、`img/rammus.png` | LINE 卡片用的 Logo（LINE 不支援 webp） |
+
+修改卡片：改 `flex.json` 後，`flex-message.json` 的 `contents` 也要同步更新。

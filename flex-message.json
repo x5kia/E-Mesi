@@ -1,0 +1,749 @@
+{
+  "type": "flex",
+  "altText": "楊庭瑋 Terry Yang｜電子名片",
+  "contents": {
+    "type": "carousel",
+    "contents": [
+      {
+        "type": "bubble",
+        "size": "mega",
+        "hero": {
+          "type": "image",
+          "url": "https://woodtobar-terry.netlify.app/img/portrait.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "uri": "https://woodtobar-terry.netlify.app"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "sm",
+          "paddingAll": "18px",
+          "contents": [
+            {
+              "type": "text",
+              "text": "楊庭瑋",
+              "wrap": true,
+              "size": "xxl",
+              "weight": "bold",
+              "color": "#151A18"
+            },
+            {
+              "type": "text",
+              "text": "YANG TING WEI · Terry Yang",
+              "wrap": true,
+              "size": "xs",
+              "color": "#555E59"
+            },
+            {
+              "type": "separator",
+              "margin": "md"
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "margin": "md",
+              "spacing": "xs",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "spacing": "sm",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "●",
+                      "size": "xxs",
+                      "color": "#2E7D3A",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "農禾企業",
+                      "wrap": true,
+                      "size": "sm",
+                      "weight": "bold",
+                      "color": "#151A18",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "業務代表",
+                      "wrap": true,
+                      "size": "xs",
+                      "color": "#555E59",
+                      "flex": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "spacing": "sm",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "●",
+                      "size": "xxs",
+                      "color": "#1F6E9C",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "拉姆斯行動酒吧",
+                      "wrap": true,
+                      "size": "sm",
+                      "weight": "bold",
+                      "color": "#151A18",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "創辦人",
+                      "wrap": true,
+                      "size": "xs",
+                      "color": "#555E59",
+                      "flex": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "0970-392-207 ／ 0910-892-857",
+              "wrap": true,
+              "size": "sm",
+              "color": "#151A18",
+              "margin": "md"
+            }
+          ]
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "sm",
+          "contents": [
+            {
+              "type": "button",
+              "style": "primary",
+              "height": "sm",
+              "action": {
+                "type": "uri",
+                "label": "撥打 0970-392-207",
+                "uri": "tel:+886970392207"
+              },
+              "color": "#151A18"
+            },
+            {
+              "type": "button",
+              "style": "secondary",
+              "height": "sm",
+              "action": {
+                "type": "uri",
+                "label": "看完整電子名片",
+                "uri": "https://woodtobar-terry.netlify.app"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "header": {
+          "type": "box",
+          "layout": "vertical",
+          "backgroundColor": "#2E7D3A",
+          "paddingAll": "18px",
+          "spacing": "xs",
+          "contents": [
+            {
+              "type": "text",
+              "text": "農禾企業股份有限公司・業務代表",
+              "wrap": true,
+              "size": "xs",
+              "color": "#FFFFFFCC"
+            },
+            {
+              "type": "text",
+              "text": "好木料，一個窗口搞定",
+              "wrap": true,
+              "size": "lg",
+              "weight": "bold",
+              "color": "#FFFFFF"
+            }
+          ]
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "md",
+          "paddingAll": "18px",
+          "contents": [
+            {
+              "type": "image",
+              "url": "https://woodtobar-terry.netlify.app/img/lh-logo.png",
+              "size": "full",
+              "aspectRatio": "980:135",
+              "aspectMode": "fit"
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "backgroundColor": "#E5F1E7",
+              "cornerRadius": "md",
+              "paddingAll": "12px",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "專營",
+                  "wrap": true,
+                  "size": "xxs",
+                  "color": "#2E7D3A"
+                },
+                {
+                  "type": "text",
+                  "text": "北美黃檜、美西側柏（香杉）、花旗松",
+                  "wrap": true,
+                  "size": "sm",
+                  "weight": "bold",
+                  "color": "#2E7D3A"
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "spacing": "xs",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "spacing": "sm",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "●",
+                      "size": "xxs",
+                      "color": "#2E7D3A",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "原木寬板",
+                      "wrap": true,
+                      "size": "sm",
+                      "weight": "bold",
+                      "color": "#151A18",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "一木成桌",
+                      "wrap": true,
+                      "size": "xs",
+                      "color": "#555E59",
+                      "flex": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "spacing": "sm",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "●",
+                      "size": "xxs",
+                      "color": "#2E7D3A",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "客製化家具",
+                      "wrap": true,
+                      "size": "sm",
+                      "weight": "bold",
+                      "color": "#151A18",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "依空間量身製作",
+                      "wrap": true,
+                      "size": "xs",
+                      "color": "#555E59",
+                      "flex": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "spacing": "sm",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "●",
+                      "size": "xxs",
+                      "color": "#2E7D3A",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "客製化獎牌",
+                      "wrap": true,
+                      "size": "sm",
+                      "weight": "bold",
+                      "color": "#151A18",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "企業表揚、紀念",
+                      "wrap": true,
+                      "size": "xs",
+                      "color": "#555E59",
+                      "flex": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "spacing": "sm",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "●",
+                      "size": "xxs",
+                      "color": "#2E7D3A",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "特殊規格製作",
+                      "wrap": true,
+                      "size": "sm",
+                      "weight": "bold",
+                      "color": "#151A18",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "依圖加工",
+                      "wrap": true,
+                      "size": "xs",
+                      "color": "#555E59",
+                      "flex": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "spacing": "sm",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "●",
+                      "size": "xxs",
+                      "color": "#2E7D3A",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "地板鋪設",
+                      "wrap": true,
+                      "size": "sm",
+                      "weight": "bold",
+                      "color": "#151A18",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "選材到施工",
+                      "wrap": true,
+                      "size": "xs",
+                      "color": "#555E59",
+                      "flex": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "宜蘭縣五結鄉國民南路 3-6 號｜(03) 960-3183",
+              "wrap": true,
+              "size": "xxs",
+              "color": "#555E59"
+            }
+          ]
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "sm",
+          "contents": [
+            {
+              "type": "button",
+              "style": "primary",
+              "height": "sm",
+              "action": {
+                "type": "uri",
+                "label": "撥打公司電話",
+                "uri": "tel:+88639603183"
+              },
+              "color": "#2E7D3A"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "button",
+                  "style": "secondary",
+                  "height": "sm",
+                  "action": {
+                    "type": "uri",
+                    "label": "導航到展場",
+                    "uri": "https://maps.google.com/?q=%E5%AE%9C%E8%98%AD%E7%B8%A3%E4%BA%94%E7%B5%90%E9%84%89%E5%9C%8B%E6%B0%91%E5%8D%97%E8%B7%AF3-6%E8%99%9F"
+                  }
+                },
+                {
+                  "type": "button",
+                  "style": "secondary",
+                  "height": "sm",
+                  "action": {
+                    "type": "uri",
+                    "label": "木材介紹",
+                    "uri": "https://woodtobar-terry.netlify.app/#wood"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "header": {
+          "type": "box",
+          "layout": "vertical",
+          "backgroundColor": "#1F6E9C",
+          "paddingAll": "18px",
+          "spacing": "xs",
+          "contents": [
+            {
+              "type": "text",
+              "text": "拉姆斯行動酒吧・創辦人",
+              "wrap": true,
+              "size": "xs",
+              "color": "#FFFFFFCC"
+            },
+            {
+              "type": "text",
+              "text": "把吧台帶到你的派對現場",
+              "wrap": true,
+              "size": "lg",
+              "weight": "bold",
+              "color": "#FFFFFF"
+            }
+          ]
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "md",
+          "paddingAll": "18px",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "md",
+              "contents": [
+                {
+                  "type": "image",
+                  "url": "https://woodtobar-terry.netlify.app/img/rammus.png",
+                  "size": "xs",
+                  "aspectRatio": "1:1",
+                  "flex": 0
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "RAMMUS LITTLE BAR",
+                      "wrap": true,
+                      "size": "xs",
+                      "weight": "bold",
+                      "color": "#151A18"
+                    },
+                    {
+                      "type": "text",
+                      "text": "IG @rammus.littlebar",
+                      "wrap": true,
+                      "size": "xxs",
+                      "color": "#555E59"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "backgroundColor": "#E2EFF7",
+              "cornerRadius": "md",
+              "paddingAll": "12px",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "喝完不用移動",
+                  "wrap": true,
+                  "size": "md",
+                  "weight": "bold",
+                  "color": "#1F6E9C"
+                },
+                {
+                  "type": "text",
+                  "text": "吧台到你家、民宿或營地，盡興後就地休息",
+                  "wrap": true,
+                  "size": "xs",
+                  "color": "#1F6E9C"
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "spacing": "xs",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "spacing": "sm",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "●",
+                      "size": "xxs",
+                      "color": "#1F6E9C",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "慶生派對",
+                      "wrap": true,
+                      "size": "sm",
+                      "weight": "bold",
+                      "color": "#151A18",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "專屬特調",
+                      "wrap": true,
+                      "size": "xs",
+                      "color": "#555E59",
+                      "flex": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "spacing": "sm",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "●",
+                      "size": "xxs",
+                      "color": "#1F6E9C",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "餐會活動",
+                      "wrap": true,
+                      "size": "sm",
+                      "weight": "bold",
+                      "color": "#151A18",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "聚餐、春酒尾牙",
+                      "wrap": true,
+                      "size": "xs",
+                      "color": "#555E59",
+                      "flex": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "spacing": "sm",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "●",
+                      "size": "xxs",
+                      "color": "#1F6E9C",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "到府服務",
+                      "wrap": true,
+                      "size": "sm",
+                      "weight": "bold",
+                      "color": "#151A18",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "吧台到你家",
+                      "wrap": true,
+                      "size": "xs",
+                      "color": "#555E59",
+                      "flex": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "spacing": "sm",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "●",
+                      "size": "xxs",
+                      "color": "#1F6E9C",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "民宿包棟・露營",
+                      "wrap": true,
+                      "size": "sm",
+                      "weight": "bold",
+                      "color": "#151A18",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旅行夜晚的亮點",
+                      "wrap": true,
+                      "size": "xs",
+                      "color": "#555E59",
+                      "flex": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "box",
+                  "layout": "baseline",
+                  "spacing": "sm",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "●",
+                      "size": "xxs",
+                      "color": "#1F6E9C",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "餐點服務",
+                      "wrap": true,
+                      "size": "sm",
+                      "weight": "bold",
+                      "color": "#151A18",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "酒水餐食一次到位",
+                      "wrap": true,
+                      "size": "xs",
+                      "color": "#555E59",
+                      "flex": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "禁止酒駕　飲酒過量，有害健康　未成年請勿飲酒",
+              "wrap": true,
+              "size": "xxs",
+              "color": "#555E59",
+              "align": "center"
+            }
+          ]
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "sm",
+          "contents": [
+            {
+              "type": "button",
+              "style": "primary",
+              "height": "sm",
+              "action": {
+                "type": "uri",
+                "label": "加我 LINE 預約",
+                "uri": "https://line.me/ti/p/~x5kia"
+              },
+              "color": "#1F6E9C"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "sm",
+              "contents": [
+                {
+                  "type": "button",
+                  "style": "secondary",
+                  "height": "sm",
+                  "action": {
+                    "type": "uri",
+                    "label": "追蹤 IG",
+                    "uri": "https://www.instagram.com/rammus.littlebar"
+                  }
+                },
+                {
+                  "type": "button",
+                  "style": "secondary",
+                  "height": "sm",
+                  "action": {
+                    "type": "uri",
+                    "label": "酒吧介紹",
+                    "uri": "https://woodtobar-terry.netlify.app/#bar"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
