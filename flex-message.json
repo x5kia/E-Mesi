@@ -164,14 +164,14 @@
           "contents": [
             {
               "type": "text",
-              "text": "農禾企業股份有限公司・業務代表",
+              "text": "農禾企業・業務代表 楊庭瑋",
               "wrap": true,
               "size": "xs",
               "color": "#FFFFFFCC"
             },
             {
               "type": "text",
-              "text": "說出用途，剩下交給庭瑋",
+              "text": "北美好木料，客製到完工",
               "wrap": true,
               "size": "lg",
               "weight": "bold",
@@ -217,6 +217,14 @@
               ]
             },
             {
+              "type": "text",
+              "text": "你要我幫到哪一步，都可以",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#151A18",
+              "wrap": true
+            },
+            {
               "type": "box",
               "layout": "vertical",
               "spacing": "md",
@@ -224,11 +232,10 @@
                 {
                   "type": "box",
                   "layout": "vertical",
-                  "spacing": "none",
                   "contents": [
                     {
                       "type": "text",
-                      "text": "原木寬板",
+                      "text": "1 選材媒合",
                       "size": "sm",
                       "weight": "bold",
                       "color": "#2E7D3A",
@@ -236,7 +243,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "不要拼接板？一木成桌，紋理獨一無二",
+                      "text": "樹種、等級、尺寸，大料寬板也找得到",
                       "size": "xs",
                       "color": "#151A18",
                       "wrap": true
@@ -246,11 +253,10 @@
                 {
                   "type": "box",
                   "layout": "vertical",
-                  "spacing": "none",
                   "contents": [
                     {
                       "type": "text",
-                      "text": "客製化家具",
+                      "text": "2 加工媒合",
                       "size": "sm",
                       "weight": "bold",
                       "color": "#2E7D3A",
@@ -258,7 +264,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "現成的差一點？依空間量身做到剛好",
+                      "text": "裁切、刨光、拼板、塗裝一次到位",
                       "size": "xs",
                       "color": "#151A18",
                       "wrap": true
@@ -268,11 +274,10 @@
                 {
                   "type": "box",
                   "layout": "vertical",
-                  "spacing": "none",
                   "contents": [
                     {
                       "type": "text",
-                      "text": "客製化獎牌",
+                      "text": "3 職人媒合",
                       "size": "sm",
                       "weight": "bold",
                       "color": "#2E7D3A",
@@ -280,7 +285,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "壓克力太普通？實木有溫度，捨不得收",
+                      "text": "木工、家具、雕刻、地板師傅",
                       "size": "xs",
                       "color": "#151A18",
                       "wrap": true
@@ -290,11 +295,10 @@
                 {
                   "type": "box",
                   "layout": "vertical",
-                  "spacing": "none",
                   "contents": [
                     {
                       "type": "text",
-                      "text": "特殊規格製作",
+                      "text": "4 設計對接",
                       "size": "sm",
                       "weight": "bold",
                       "color": "#2E7D3A",
@@ -302,7 +306,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "尺寸到處問不到？依圖加工一次到位",
+                      "text": "和設計師溝通圖面，做得出來",
                       "size": "xs",
                       "color": "#151A18",
                       "wrap": true
@@ -312,11 +316,10 @@
                 {
                   "type": "box",
                   "layout": "vertical",
-                  "spacing": "none",
                   "contents": [
                     {
                       "type": "text",
-                      "text": "地板鋪設",
+                      "text": "5 統籌到完工",
                       "size": "sm",
                       "weight": "bold",
                       "color": "#2E7D3A",
@@ -324,7 +327,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "料和師傅分開找？選材到施工一個窗口",
+                      "text": "時程、進度、驗收、售後一手包辦",
                       "size": "xs",
                       "color": "#151A18",
                       "wrap": true
@@ -332,14 +335,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "text",
-              "text": "用途諮詢・陪你看料・規格報價・進度追蹤，一個窗口到底",
-              "size": "xs",
-              "color": "#2E7D3A",
-              "weight": "bold",
-              "wrap": true
             },
             {
               "type": "text",
@@ -377,8 +372,8 @@
                   "height": "sm",
                   "action": {
                     "type": "uri",
-                    "label": "導航到展場",
-                    "uri": "https://maps.google.com/?q=%E5%AE%9C%E8%98%AD%E7%B8%A3%E4%BA%94%E7%B5%90%E9%84%89%E5%9C%8B%E6%B0%91%E5%8D%97%E8%B7%AF3-6%E8%99%9F"
+                    "label": "媒合範圍",
+                    "uri": "https://woodtobar-terry.netlify.app/#wood-match"
                   }
                 },
                 {
@@ -387,8 +382,8 @@
                   "height": "sm",
                   "action": {
                     "type": "uri",
-                    "label": "庭瑋的服務",
-                    "uri": "https://woodtobar-terry.netlify.app/#wood-craft"
+                    "label": "客製服務",
+                    "uri": "https://woodtobar-terry.netlify.app/#wood"
                   }
                 }
               ]

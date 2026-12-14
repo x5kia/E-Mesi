@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>楊庭瑋 電子名片</title>
-<meta name="claude:search" content="A swipeable digital business card with one person's cover photo and two business identities: a timber company and a mobile cocktail bar. Visitors swipe sideways through pages of services, pain points and solutions, value, process and contact buttons. Green pages for wood, blue pages for the bar. Also called an e-card, digital name card or vCard page.">
+<meta name="claude:search" content="A swipeable digital business card with one person's cover photo and two business identities: custom woodwork project management and a mobile cocktail bar. Visitors swipe sideways through pages of services, pain points and solutions, value, process and contact buttons. Green pages for wood, blue pages for the bar. Also called an e-card, digital name card or vCard page.">
 <meta name="description" content="楊庭瑋 Terry Yang｜農禾企業 業務代表・拉姆斯行動酒吧 創辦人">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="楊庭瑋 Terry Yang｜電子名片">
@@ -68,6 +68,7 @@ footer{display:flex;align-items:center;justify-content:center;gap:12px;padding:8
 .roles i{width:10px;height:10px;border-radius:50%;flex:none}
 .roles b{font-weight:700}
 .roles span{margin-left:auto;opacity:.8}
+.now{font-size:13px;color:#d5dbe4;letter-spacing:.04em}
 .phones{display:flex;flex-wrap:wrap;gap:8px}
 .pill{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 16px;border-radius:22px;text-decoration:none;font-weight:500;letter-spacing:.02em}
 .pill.w{background:#fff;color:#151a18}
@@ -78,7 +79,7 @@ footer{display:flex;align-items:center;justify-content:center;gap:12px;padding:8
   <div class="cv">
     <div><h1>楊庭瑋</h1><div class="en">YANG TING WEI · Terry Yang</div></div>
     <div class="roles">
-      <button type="button" data-go="wood"><i style="background:#5cbf6a"></i><b>農禾企業</b>業務代表<span>›</span></button>
+      <button type="button" data-go="wood"><i style="background:#5cbf6a"></i><b>農禾企業</b>業務代表・木作客製<span>›</span></button>
       <button type="button" data-go="bar"><i style="background:#5fb4e6"></i><b>拉姆斯行動酒吧</b>創辦人<span>›</span></button>
     </div>
     <div class="phones">
@@ -116,17 +117,6 @@ h3{margin:6px 0 0;font-size:15px}
 .band p{margin:0;font-size:14px;opacity:.92}
 </style>
 
-<section class="pg" id="wood" data-k="wood" aria-label="農禾木材：介紹與服務">
-  <div class="hd g"><small>農禾企業股份有限公司・業務代表</small><h2>好木料，一個窗口搞定</h2><p>從選材、加工到施工</p></div>
-  <div class="bd">
-    <div class="plate"><img src="img/lh-logo.webp" alt="農禾企業股份有限公司 LONG HAEUSER ENTERPRISE CO., LTD."></div>
-    <div class="band g"><small>專營</small><b>北美黃檜、美西側柏（香杉）、花旗松</b></div>
-    <div class="sweet g"><small>甜蜜點</small><b>選對木頭，一次做對</b><p>樹種、規格、加工、施工都由同一個窗口把關。你只要說出用途，剩下的交給我們。</p></div>
-    <h3>應用範圍</h3><div class="chips" id="wUse"></div>
-    <h3>適合的客戶</h3><div class="chips" id="wCli"></div>
-  </div>
-</section>
-
 <style>
 .pain{display:flex;flex-direction:column;gap:10px}
 .ps{display:flex;flex-direction:column;gap:10px}
@@ -145,14 +135,6 @@ h3{margin:6px 0 0;font-size:15px}
 .pain p{margin:0;display:flex;gap:8px;align-items:flex-start;font-weight:500}
 .pain p .tag{flex:none;padding:2px 8px;font-size:12px}
 </style>
-<section class="pg" id="wood-pain" data-k="wood" aria-label="農禾木材：服務的痛點與甜蜜點">
-  <div class="hd g"><small>服務細項・痛點 × 甜蜜點</small><h2>你卡關的地方，正是我們的專長</h2></div>
-  <div class="bd">
-    <h3>木材供應</h3><div class="ps" id="wSup"></div>
-    <h3>專案服務</h3><div class="ps" id="wPro"></div>
-  </div>
-</section>
-
 <style>
 .val{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .val div{border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:4px;color:#fff}
@@ -172,31 +154,6 @@ h3{margin:6px 0 0;font-size:15px}
 .me{border-radius:16px;padding:16px;background:#16201c;color:#fff;display:flex;flex-direction:column;gap:6px}
 .me b{font-family:"Noto Serif TC","Noto Sans TC",serif;font-size:20px;letter-spacing:.04em}.me p{margin:0;font-size:14px;opacity:.9}
 </style>
-<section class="pg" id="wood-craft" data-k="wood" aria-label="農禾木材：庭瑋能給你的服務">
-  <div class="hd g"><small>庭瑋能給你的服務</small><h2>你只要說出用途，剩下的我來</h2><p>農禾業務代表 楊庭瑋</p></div>
-  <div class="bd">
-    <div class="ps" id="wMe"></div>
-    <h3>板材怎麼選？庭瑋幫你比給你看</h3>
-    <div class="cmp" id="wCmp"></div>
-    <div class="sweet g"><small>甜蜜點</small><b>不買貴的，買對的</b><p>告訴我用途和預算，我幫你配到剛好的板材。</p></div>
-    <div class="me"><b>找庭瑋，就是找一個懂木頭的窗口</b><p>歡迎到宜蘭展場看實料、摸紋理，再決定適合你的那一塊。</p></div>
-    <div class="acts">
-      <a class="p g" href="tel:+886910892857">打給庭瑋</a>
-      <a href="https://line.me/ti/p/~x5kia" target="_blank" rel="noopener">LINE 庭瑋</a>
-      <a href="https://maps.google.com/?q=宜蘭縣五結鄉國民南路3-6號" target="_blank" rel="noopener">預約看料・導航</a>
-      <a href="terry-yang.vcf" download>加入通訊錄</a>
-    </div>
-  </div>
-</section>
-
-<section class="pg" id="wood-value" data-k="wood" aria-label="農禾木材：價值與流程">
-  <div class="hd g"><small>帶給你的價值</small><h2>不只是賣木頭</h2></div>
-  <div class="bd">
-    <div class="val g" id="wVal"></div>
-    <h3>合作流程</h3><div class="steps g" id="wStep"></div>
-  </div>
-</section>
-
 <style>
 .acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .acts a,.acts button{min-height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;border:1px solid var(--line);background:var(--card);cursor:pointer;padding:0 8px;text-align:center}
@@ -211,22 +168,78 @@ dt{font-size:12px;color:var(--mute)}dd{margin:0;font-size:15px;overflow-wrap:any
 .qr{display:flex;gap:14px;align-items:center;background:var(--soft);border-radius:16px;padding:14px}
 .qr img{width:112px;height:112px;background:#fff;border-radius:10px;padding:4px;flex:none}
 </style>
+<section class="pg" id="wood" data-k="wood" aria-label="農禾木材：介紹">
+  <div class="hd g"><small>農禾企業股份有限公司・業務代表 楊庭瑋</small><h2>北美好木料，客製到完工</h2><p>農禾專營北美木材，庭瑋幫你客製、媒合到完工</p></div>
+  <div class="bd">
+    <div class="plate"><img src="img/lh-logo.webp" alt="農禾企業股份有限公司 LONG HAEUSER ENTERPRISE CO., LTD."></div>
+    <div class="band g"><small>農禾專營</small><b>北美黃檜、美西側柏（香杉）、花旗松</b></div>
+    <div class="sweet g"><small>庭瑋的強項</small><b>現成品做不到的，交給我</b><p>特殊尺寸、特殊造型、特殊用途，正是我最擅長的。選材、規格、加工、安裝，一個窗口負責到底。</p></div>
+    <h3>客製項目</h3><div class="chips" id="wUse"></div>
+    <h3>適合的客戶</h3><div class="chips" id="wCli"></div>
+    <div class="me"><b>找庭瑋，就是找一個懂木頭的專案窗口</b><p>從你腦中的想法，到現場完工的那一刻，我都在。</p></div>
+  </div>
+</section>
+
+<section class="pg" id="wood-pain" data-k="wood" aria-label="農禾木材：痛點與甜蜜點">
+  <div class="hd g"><small>客製服務・痛點 × 甜蜜點</small><h2>你卡關的地方，正是我的專長</h2></div>
+  <div class="bd"><div class="ps" id="wPro"></div></div>
+</section>
+
+<section class="pg" id="wood-craft" data-k="wood" aria-label="農禾木材：庭瑋能給你的服務">
+  <div class="hd g"><small>庭瑋能給你的服務</small><h2>你只要說出用途，剩下的我來</h2><p>農禾企業 業務代表 楊庭瑋</p></div>
+  <div class="bd">
+    <div class="ps" id="wMe"></div>
+    <h3>板材怎麼選？庭瑋幫你比給你看</h3>
+    <div class="cmp" id="wCmp"></div>
+    <div class="sweet g"><small>甜蜜點</small><b>不買貴的，買對的</b><p>告訴我用途和預算，我幫你配到剛好的板材。</p></div>
+  </div>
+</section>
+
+<section class="pg" id="wood-value" data-k="wood" aria-label="農禾木材：價值與流程">
+  <div class="hd g"><small>帶給你的價值</small><h2>不只是做木工，是把案子做好</h2></div>
+  <div class="bd">
+    <div class="val g" id="wVal"></div>
+    <h3>合作流程</h3><div class="steps g" id="wStep"></div>
+  </div>
+</section>
+
+<style>
+.lad{display:flex;flex-direction:column;gap:8px}
+.lad article{border:1px solid var(--line);border-radius:16px;padding:13px 14px;display:flex;flex-direction:column;gap:6px}
+.lad header{display:flex;align-items:center;justify-content:flex-start;gap:10px;padding:0}
+.lad i{width:30px;height:30px;border-radius:50%;background:var(--g);color:#fff;font-style:normal;font-weight:700;display:grid;place-items:center;flex:none}
+.lad h4{margin:0;font-size:17px}
+.lad .bar{height:6px;border-radius:3px;background:var(--soft)}
+.lad .bar span{display:block;height:100%;border-radius:3px;background:var(--g)}
+.lad p{margin:0;font-size:14px;line-height:1.55}
+.lad p.you{color:light-dark(#1f5c28,#bfe3c5);font-weight:500}
+</style>
+<section class="pg" id="wood-match" data-k="wood" aria-label="農禾木材：媒合範圍">
+  <div class="hd g"><small>媒合範圍</small><h2>要我幫到哪一步，都可以</h2><p>從找一塊料，到整個案子完工</p></div>
+  <div class="bd">
+    <div class="lad" id="wMatch"></div>
+    <div class="sweet g"><small>甜蜜點</small><b>你只對一個人，事情全部到位</b><p>料、加工廠、師傅、設計師，由庭瑋幫你找、幫你溝通、幫你盯，你不用一家一家問。</p></div>
+    <h3>農禾專營木料，我幫你配對</h3>
+    <div class="ps" id="wSup"></div>
+  </div>
+</section>
+
 <section class="pg" id="wood-contact" data-k="wood" aria-label="農禾木材：聯絡">
-  <div class="hd g"><small>聯絡資訊</small><h2>歡迎到宜蘭展場看實料</h2></div>
+  <div class="hd g"><small>聯絡庭瑋</small><h2>有想做的木作，直接找我</h2></div>
   <div class="bd">
     <div class="acts">
       <a class="p g" href="tel:+886910892857">打給庭瑋</a>
       <a href="https://line.me/ti/p/~x5kia" target="_blank" rel="noopener">LINE 庭瑋</a>
       <a href="mailto:terry@longhaeuser.com">寄信給我</a>
-      <a href="https://maps.google.com/?q=宜蘭縣五結鄉國民南路3-6號" target="_blank" rel="noopener">導航到展場</a>
-      <a href="https://www.longhoh.com.tw" target="_blank" rel="noopener">官方網站</a>
-      <a href="terry-yang.vcf" download>加入通訊錄</a>
+      <a href="https://www.longhoh.com.tw" target="_blank" rel="noopener">農禾官網</a>
+      <a href="https://maps.google.com/?q=宜蘭縣五結鄉國民南路3-6號" target="_blank" rel="noopener">預約看料・導航</a>
+            <a href="terry-yang.vcf" download>加入通訊錄</a>
     </div>
     <dl>
-      <div><dt>展場 &amp; 業務部</dt><dd>26845 宜蘭縣五結鄉國民南路 3-6 號</dd></div>
       <div><dt>手機</dt><dd>0910-892-857 ／ 0970-392-207</dd></div>
+      <div><dt>LINE ID</dt><dd>x5kia</dd></div>
       <div><dt>Email</dt><dd>terry@longhaeuser.com</dd></div>
-      <div><dt>網站</dt><dd>www.longhoh.com.tw</dd></div>
+      <div><dt>農禾展場（看料地點）</dt><dd>26845 宜蘭縣五結鄉國民南路 3-6 號</dd></div>
     </dl>
   </div>
 </section>
@@ -298,8 +311,16 @@ $('wSup').innerHTML=ps([
  ['美西側柏（香杉）','戶外木作怕潮怕腐，木料又重，施工吃力','質輕好加工、天然耐候，室內外都好用'],
  ['花旗松','木構建築要大跨距，材料強度不夠就得多加柱子','強度高、尺寸大，撐得起開闊的梁柱空間'],
  ['碳化木・集成材','日曬雨淋之後木作翹曲變形，維修沒完沒了','尺寸穩定、不易變形，戶外景觀更省心'],
- ['原木寬板（桌板）','想要一張有故事的大桌，市面上幾乎都是拼接板','一木成桌，紋理獨一無二，可以傳家的桌子']],'g');
+ ['原木寬板（桌板）','大尺寸實木板難找，找到也不知道品質如何','整片原木直接挑，紋理看得到、摸得到']],'g');
+$('wMatch').innerHTML=[
+ ['選材媒合','依用途找對的木料：樹種、等級、尺寸，大料、寬板也找得到','買對材料，不花冤枉錢',20],
+ ['加工媒合','裁切、刨光、拼板、塗裝，配對適合的加工方式與加工廠','規格一次到位，不用自己跑工廠',40],
+ ['職人媒合','木工、家具師傅、雕刻、地板師傅，找對做這件事的人','對的人做對的事，品質有保障',60],
+ ['設計對接','和你的設計師、建築師溝通圖面與規格，把想法變成做得出來的東西','設計不打折，現場不出錯',80],
+ ['統籌到完工','時程、進度、驗收、售後全部一手包辦','你只對一個人，案子從頭到尾有人負責',100]
+].map(([t,d,y,w],i)=>`<article><header><i>${i+1}</i><h4>${esc(t)}</h4></header><div class="bar"><span style="width:${w}%"></span></div><p>${esc(d)}</p><p class="you">你得到：${esc(y)}</p></article>`).join('');
 $('wPro').innerHTML=ps([
+ ['原木寬板桌','想要一張有故事的大桌，市面上幾乎都是拼接板','一木成桌，紋理獨一無二，可以傳家的桌子'],
  ['客製化家具','現成家具尺寸差一點、風格差一點，怎麼擺都不對','依空間量身製作，從選材開始就為你的家設計'],
  ['客製化獎牌','壓克力獎牌千篇一律，收到就收進抽屜','實木質感有溫度，讓人捨不得收起來'],
  ['特殊規格製作','非標準尺寸到處問不到，買到還得再找人加工','依圖面裁切加工，一次到位'],
@@ -315,10 +336,10 @@ $('wCmp').innerHTML=[
  ['實木直拼板','整條實木料橫向拼接，木紋交錯排列','實木質感、紋理整齊，較不易翹曲','餐桌、書桌、檯面'],
  ['集成材','小料接長、膠合成大料','尺寸最穩定','結構梁柱、長跨距、層板']
 ].map(([t,h,f,u])=>`<article><h4>${esc(t)}</h4><dt>怎麼做</dt><dd>${esc(h)}</dd><dt>特色</dt><dd>${esc(f)}</dd><dt>適合</dt><dd>${esc(u)}</dd></article>`).join('');
-$('wUse').innerHTML=chips(['神社寺廟用建材','室內裝修用材','木構建築用材','戶外景觀用材','碳化木、集成材','原木寬板（桌板）']);
+$('wUse').innerHTML=chips(['客製家具','原木寬板桌','客製實木獎牌','特殊規格加工','地板鋪設','寺廟・和風建材','木構建築','戶外景觀木作']);
 $('wCli').innerHTML=chips(['寺廟・神社','建築師・設計師','營造・木構廠商','景觀工程','自宅・工作室屋主']);
-$('wVal').innerHTML=val([['省心','一個窗口，選材到施工'],['看得到實料','宜蘭展場親自挑選'],['用得對','依用途配對樹種，減少變形腐朽'],['獨一無二','原木寬板與客製作品']]);
-$('wStep').innerHTML=steps([['需求諮詢','用途、尺寸、預算、時程'],['選材與報價','建議樹種，附規格與報價'],['加工製作','裁切加工、家具或獎牌製作'],['交貨・施工','配送、地板鋪設與售後服務']]);
+$('wVal').innerHTML=val([['完全客製','尺寸、造型、用途都照你的需求'],['一個窗口','選材到完工，有事找庭瑋'],['用得對','依用途配對樹種，減少變形腐朽'],['獨一無二','每一件都是為你做的']]);
+$('wStep').innerHTML=steps([['需求諮詢','用途、空間、尺寸、預算、時程'],['方案與選材','比較板材與做法，挑出最適合的'],['規格與報價','尺寸、加工、表面處理寫清楚'],['製作與進度','加工、配送、施工，主動回報'],['交件與售後','驗收、保養說明，之後有事找我']]);
 $('bUse').innerHTML=chips(['生日派對','公司聚餐・尾牙春酒','朋友家聚','民宿包棟','露營・車宿']);
 $('bSvc').innerHTML=ps([
  ['慶生派對','生日只有蛋糕和啤酒，少了一點驚喜','為壽星調一杯專屬特調，現場就是最好的禮物'],
