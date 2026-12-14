@@ -164,6 +164,31 @@ h3{margin:6px 0 0;font-size:15px}
 .steps.g i{background:var(--g)}.steps.b i{background:var(--b)}
 .steps b{display:block}.steps span{font-size:13px;color:var(--mute)}
 </style>
+<style>
+.cmp{display:flex;flex-direction:column;gap:8px}
+.cmp article{background:var(--soft);border-radius:14px;padding:13px 14px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}
+.cmp h4{grid-column:1/-1;margin:0 0 2px;font-size:17px;color:var(--g)}
+.cmp dt{color:var(--mute);font-size:13px;white-space:nowrap}.cmp dd{margin:0}
+.me{border-radius:16px;padding:16px;background:#16201c;color:#fff;display:flex;flex-direction:column;gap:6px}
+.me b{font-family:"Noto Serif TC","Noto Sans TC",serif;font-size:20px;letter-spacing:.04em}.me p{margin:0;font-size:14px;opacity:.9}
+</style>
+<section class="pg" id="wood-craft" data-k="wood" aria-label="農禾木材：庭瑋能給你的服務">
+  <div class="hd g"><small>庭瑋能給你的服務</small><h2>你只要說出用途，剩下的我來</h2><p>農禾業務代表 楊庭瑋</p></div>
+  <div class="bd">
+    <div class="ps" id="wMe"></div>
+    <h3>板材怎麼選？庭瑋幫你比給你看</h3>
+    <div class="cmp" id="wCmp"></div>
+    <div class="sweet g"><small>甜蜜點</small><b>不買貴的，買對的</b><p>告訴我用途和預算，我幫你配到剛好的板材。</p></div>
+    <div class="me"><b>找庭瑋，就是找一個懂木頭的窗口</b><p>歡迎到宜蘭展場看實料、摸紋理，再決定適合你的那一塊。</p></div>
+    <div class="acts">
+      <a class="p g" href="tel:+886910892857">打給庭瑋</a>
+      <a href="https://line.me/ti/p/~x5kia" target="_blank" rel="noopener">LINE 庭瑋</a>
+      <a href="https://maps.google.com/?q=宜蘭縣五結鄉國民南路3-6號" target="_blank" rel="noopener">預約看料・導航</a>
+      <a href="terry-yang.vcf" download>加入通訊錄</a>
+    </div>
+  </div>
+</section>
+
 <section class="pg" id="wood-value" data-k="wood" aria-label="農禾木材：價值與流程">
   <div class="hd g"><small>帶給你的價值</small><h2>不只是賣木頭</h2></div>
   <div class="bd">
@@ -281,6 +306,17 @@ $('wPro').innerHTML=ps([
  ['客製化獎牌','壓克力獎牌千篇一律，收到就收進抽屜','實木質感有溫度，讓人捨不得收起來'],
  ['特殊規格製作','非標準尺寸到處問不到，買到還得再找人加工','依圖面裁切加工，一次到位'],
  ['地板鋪設','買料、找師傅分開處理，出了問題互相推責任','選材到施工同一窗口，品質與責任一條龍']],'g');
+$('wMe').innerHTML=ps([
+ ['用途諮詢｜先聽你要做什麼','不知道該用哪種木頭、要買多少、會不會買錯','說出用途就好，庭瑋幫你配樹種、規格和數量'],
+ ['陪你看料｜宜蘭展場一起挑','網路照片看不出紋理、節眼和色澤','現場摸實料、看紋理，挑到你喜歡的那一塊'],
+ ['規格與報價｜需求變成清楚的規格','尺寸、加工方式講不清楚，報價看不懂','依圖面確認尺寸、數量、加工方式，報價一目了然'],
+ ['進度與交貨｜一個窗口追到底','加工、配送、施工要自己到處問進度','庭瑋幫你對接每個環節，有事打一通電話就好'],
+ ['交貨之後｜有問題直接找我','買完就找不到人，保養也不知道怎麼做','使用和保養有疑問，直接聯絡庭瑋']],'g');
+$('wCmp').innerHTML=[
+ ['原木寬板','一整片原木','天然邊、紋理獨一無二','主桌、會議桌、空間焦點'],
+ ['實木直拼板','整條實木料橫向拼接，木紋交錯排列','實木質感、紋理整齊，較不易翹曲','餐桌、書桌、檯面'],
+ ['集成材','小料接長、膠合成大料','尺寸最穩定','結構梁柱、長跨距、層板']
+].map(([t,h,f,u])=>`<article><h4>${esc(t)}</h4><dt>怎麼做</dt><dd>${esc(h)}</dd><dt>特色</dt><dd>${esc(f)}</dd><dt>適合</dt><dd>${esc(u)}</dd></article>`).join('');
 $('wUse').innerHTML=chips(['神社寺廟用建材','室內裝修用材','木構建築用材','戶外景觀用材','碳化木、集成材','原木寬板（桌板）']);
 $('wCli').innerHTML=chips(['寺廟・神社','建築師・設計師','營造・木構廠商','景觀工程','自宅・工作室屋主']);
 $('wVal').innerHTML=val([['省心','一個窗口，選材到施工'],['看得到實料','宜蘭展場親自挑選'],['用得對','依用途配對樹種，減少變形腐朽'],['獨一無二','原木寬板與客製作品']]);

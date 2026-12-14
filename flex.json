@@ -168,7 +168,7 @@
           },
           {
             "type": "text",
-            "text": "好木料，一個窗口搞定",
+            "text": "說出用途，剩下交給庭瑋",
             "wrap": true,
             "size": "lg",
             "weight": "bold",
@@ -332,6 +332,14 @@
           },
           {
             "type": "text",
+            "text": "用途諮詢・陪你看料・規格報價・進度追蹤，一個窗口到底",
+            "size": "xs",
+            "color": "#2E7D3A",
+            "weight": "bold",
+            "wrap": true
+          },
+          {
+            "type": "text",
             "text": "宜蘭縣五結鄉國民南路 3-6 號｜(03) 960-3183",
             "wrap": true,
             "size": "xxs",
@@ -348,12 +356,12 @@
             "type": "button",
             "style": "primary",
             "height": "sm",
+            "color": "#2E7D3A",
             "action": {
               "type": "uri",
-              "label": "撥打公司電話",
-              "uri": "tel:+88639603183"
-            },
-            "color": "#2E7D3A"
+              "label": "打給庭瑋",
+              "uri": "tel:+886910892857"
+            }
           },
           {
             "type": "box",
@@ -376,8 +384,8 @@
                 "height": "sm",
                 "action": {
                   "type": "uri",
-                  "label": "木材介紹",
-                  "uri": "https://woodtobar-terry.netlify.app/#wood"
+                  "label": "庭瑋的服務",
+                  "uri": "https://woodtobar-terry.netlify.app/#wood-craft"
                 }
               }
             ]
